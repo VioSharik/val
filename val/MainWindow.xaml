@@ -1,0 +1,18 @@
+﻿<Window x:Class="val.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:val"
+        mc:Ignorable="d"
+        Title="Валидация данных" Height="200" Width="500">
+    <Grid>
+        <Button Name="btnGetData" Content="Получить данные" HorizontalAlignment="Left" Height="19" Margin="41,44,0,0" VerticalAlignment="Top" Width="117" Click="btnGetData_Click"/>
+        <Button Name="btnCheckData" Content="Отправить результат" HorizontalAlignment="Left" Height="19" Margin="41,114,0,0" VerticalAlignment="Top" Width="137" Click ="btnCheckData_Click"/>
+        <TextBlock Name ="txtData" HorizontalAlignment="Left" Height="19" Margin="250,44,0,0" TextWrapping="Wrap" Text="Ив@нов Иван Иванови4" VerticalAlignment="Top" Width="218"/>
+        <TextBlock Name ="txtResult" HorizontalAlignment="Left" Height="19" Margin="250,116,0,0" TextWrapping="Wrap" Text="Содержит недопустимые символы" VerticalAlignment="Top" Width="218"/>
+        <TextBlock HorizontalAlignment="Center" Height="30" Margin="0,142,0,0" TextWrapping="Wrap" Text="Документ ТестКейс.docx находится C:\Users\SHadrina.V.M\source\repos\val\val\bin\Debug" VerticalAlignment="Top" Width="442"/>
+
+
+    </Grid>
+</Window>
